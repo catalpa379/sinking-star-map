@@ -54,7 +54,7 @@
     },
     {
       "path": "SinkingMap/worker/compatibility.json",
-      "sha256": "79FF54FA4DDA410B6C9B02F3D9933ECCAF89F673613934366E1EFD8D66FF5F60"
+      "sha256": "CB36AE29D2CC8E22FF86C95D9E481AE4F48E4E8A1D474F239E417E9DDE1EE5D0"
     },
     {
       "path": "SinkingMap/worker/main.mjs",
