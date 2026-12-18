@@ -54,11 +54,11 @@
     },
     {
       "path": "SinkingMap/worker/compatibility.json",
-      "sha256": "E27F3E5BD8BD88848581457503C2273D072A5647923259B1A8A4B5370521150F"
+      "sha256": "79FF54FA4DDA410B6C9B02F3D9933ECCAF89F673613934366E1EFD8D66FF5F60"
     },
     {
       "path": "SinkingMap/worker/main.mjs",
-      "sha256": "685659064A9ECFD3405EE42FF4849E6FC53CE2835BD5FB786D128EC9F56C48CF"
+      "sha256": "09204AECC90DDC6F4C1341DE36980738ECB2DEF38E4A1CFAE848F61E08336DA5"
     },
     {
       "path": "SinkingMap/worker/project.mjs",
@@ -66,7 +66,7 @@
     },
     {
       "path": "SinkingMap/worker/upstream/data/schema.json",
-      "sha256": "5AF9EEF481EACCFCD8993FE2F3B9D8E6CEB16708E826BC6584AA36801D50C012"
+      "sha256": "3ABFC9736D555E53FAE083B921ED07230AE757A0900C2FB142FD349309FD8FA4"
     },
     {
       "path": "SinkingMap/worker/upstream/LICENSE",

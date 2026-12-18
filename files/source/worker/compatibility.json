@@ -1,5 +1,5 @@
 {
-  "modVersion": "0.1.21-rc1",
+  "modVersion": "0.1.22-rc1",
   "builds": [
     {
       "id": "26006400",
@@ -20,6 +20,11 @@
       "exe": "69ddb71fb6768a097f9bff204201f3a9ce960f1a325f5ed3a5c9160dc64a6ae8",
       "id": "26825502",
       "levels": "b78c8cb3796fd0bf370461b267a299dc107d90d407f4fd59c75778d98f778653"
+    },
+    {
+      "id": "27423988",
+      "levels": "21699c8bc6e7de24678ee3318debe39560c5676bff82aee52623153fa40b6883",
+      "exe": "ce1354b2da55db9c45c16c479de39c3b0857eed1f1dae07a43f61249259d16be"
     }
   ],
   "formats": {

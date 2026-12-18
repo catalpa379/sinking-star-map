@@ -88,7 +88,13 @@ function loadSnapshotOnce(game,campaign,options={}){
  if(header.base!==formats.baseEntity||hb.readBigInt64LE(8)!==BigInt(formats.baseEntity))throw new CompatibilityError('BASE_ENTITY','基础实体版本不受支持');
  const settings=entities.find(x=>x.type==='Settings').fields;
  if(settings.level_data_version!==hb.readUInt32LE(4))throw new CompatibilityError('WORLD_VERSION','存档世界版本与游戏不一致，需先由游戏正常加载');
- for(const t of history.types)if(TYPES.has(t.name)&&header.types.find(([n])=>n===t.name)?.[1]!==t.version)throw new CompatibilityError('ENTITY_SCHEMA','实体结构发生变化');
+ for(const t of history.types){
+  if(!TYPES.has(t.name))continue;
+  const packageVersion=header.types.find(([name])=>name===t.name)?.[1];
+  // Settings 59 adds two fields. The decoder retains the original indices for Settings 57 history.
+  const migratedSettings=t.name==='Settings'&&t.version===57&&packageVersion===59;
+  if(packageVersion!==t.version&&!migratedSettings)throw new CompatibilityError('ENTITY_SCHEMA','实体结构发生变化');
+ }
  applyHistory(entities,history,schema);
  const localized=readFileSync(join(game,'data','strings','s-cn.localization'),'utf8');
  const translate=new Map();for(const m of localized.matchAll(/^`([^\r\n]+)\r?\n([^\r\n]+)/gm))translate.set(m[1],m[2]);
